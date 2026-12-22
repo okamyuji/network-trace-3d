@@ -23,10 +23,10 @@
     "three": "0.187.0"
   },
   "devDependencies": {
-    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/core": "^10.2.0",
     "@types/node": "26.6.12",
     "@types/three": "0.187.0",
-    "playwright": "1.66.0",
+    "playwright": "1.66.1",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
